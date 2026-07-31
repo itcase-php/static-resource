@@ -1,0 +1,9 @@
+.trae/
+.trae-html-share-packages/
+.idea/
+.vscode/
+*.log
+*.zip
+.DS_Store
+Thumbs.db
+airs-api-guide/
